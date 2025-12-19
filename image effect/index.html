@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Image Transition Effect</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ 3D Slice Transition</h1>
+        
+        <div class="transition-container">
+            <div class="image-wrapper" id="imageWrapper"></div>
+        </div>
+
+        <div class="controls">
+            <button onclick="transitionImage('cascade')">Cascade Effect</button>
+            <button onclick="transitionImage('wave')">Wave Effect</button>
+            <button onclick="transitionImage('random')">Random Effect</button>
+            <button onclick="transitionImage('sync')">Synchronized</button>
+        </div>
+
+        <div class="image-selector" id="imageSelector"></div>
+        
+        <div class="info">
+            Click the buttons to see different 3D transition effects
+        </div>
+    </div>
+
+    <script src="script.js"> </script>
+</body>
+</html>
